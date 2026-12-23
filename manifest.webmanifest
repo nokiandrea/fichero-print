@@ -1,0 +1,20 @@
+{
+  "name": "Fichero Print",
+  "short_name": "Fichero",
+  "description": "App di stampa per Fichero 6181: PDF, documenti, foto e testo",
+  "lang": "it",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eef3f8",
+  "theme_color": "#145cb4",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"},
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {"title": "title", "text": "text", "url": "url"}
+  }
+}
